@@ -1,0 +1,444 @@
+{
+ "response": [
+  {
+   "description": "Мицуха Миямидзу — обычная девушка, уставшая от жизни в провиннции. Её отец, мэр города, ведёт избирательную кампанию, а в семейном синтоистском храме ей приходится прилюдно исполнять древние ритуалы. И она мечтает перебраться из тесного провинциального мирка в большой город.\n\nТаки Татибана — увлекающийся архитектурой старшеклассник, вынужденный работать на полставки, чтобы обеспечивать свою жизнь в Токио. Изнурённый темпом большого города, Татибана мечтает о беззаботной жизни где-нибудь в горах.\n\nОднажды герои обнаруживают, что между ними существует странная и необъяснимая связь. Во сне они меняются телами и проживают жизни друг друга. Но однажды эта способность исчезает так же внезапно, как появилась. Таки решает во что бы то ни стало отыскать Мицуху, но способны ли они узнать друг друга в реальной жизни?",
+   "poster": {
+    "fullsize": "//imgproxy.yani.tv/posters/full/1636668539.jpg",
+    "big": "//imgproxy.yani.tv/posters/full/1636668539.jpg",
+    "small": "//imgproxy.yani.tv/posters/full/1636668539.jpg",
+    "medium": "//imgproxy.yani.tv/posters/full/1636668539.jpg",
+    "huge": "//imgproxy.yani.tv/posters/full/1636668539.jpg",
+    "mega": "//imgproxy.yani.tv/posters/full/1636668539.jpg"
+   },
+   "title": "Твоё имя",
+   "anime_url": "tvoe-imya",
+   "anime_id": 1463,
+   "rating": {
+    "average": 8.96334292434387,
+    "counters": 7993,
+    "kp_rating": 8.4,
+    "anidub_rating": 0,
+    "myanimelist_rating": 8.82,
+    "worldart_rating": 9,
+    "shikimori_rating": 8.74463167768994
+   },
+   "genres": [
+    {
+     "title": "Драма",
+     "url": "/catalog/category/drama",
+     "id": 15,
+     "alias": "drama"
+    },
+    {
+     "title": "Романтика",
+     "url": "/catalog/category/romantika",
+     "id": 33,
+     "alias": "romantika"
+    },
+    {
+     "title": "Школьная жизнь",
+     "url": "/catalog/category/shkola",
+     "id": 95,
+     "alias": "shkola"
+    },
+    {
+     "title": "Сверхъестественное",
+     "url": "/catalog/category/sverh-estestvennoe",
+     "id": 103,
+     "alias": "sverh-estestvennoe"
+    }
+   ],
+   "year": 2016,
+   "min_age": {
+    "value": 3,
+    "title_long": "PG-13 (от 13 лет)",
+    "title": "PG-13"
+   },
+   "views": 639924,
+   "season": 3,
+   "anime_status": {
+    "value": 0,
+    "title": "вышел",
+    "alias": "released",
+    "class": ""
+   },
+   "type": {
+    "name": "Полнометражный фильм",
+    "value": 2,
+    "shortname": "п/ф",
+    "alias": "movie"
+   },
+   "remote_ids": {
+    "worldart_id": 8593,
+    "shikimori_id": 32281,
+    "anidub_id": 0,
+    "anilibria_alias": "kimi-no-na-wa-tvoye-imya",
+    "myanimelist_id": 32281,
+    "kp_id": 958722,
+    "worldart_type": "animation",
+    "sr_id": 0
+   },
+   "top": {
+    "category": 7,
+    "global": 30
+   },
+   "blocked_in": [
+    ""
+   ]
+  },
+  {
+   "description": "Благодаря очередному эксперименту в лаборатории Маюри Куроцути, из Уэко Мундо в Сэйрейтей возвращаются двое людей, давно пропавших в 78-м районе Руконгая. Подвергшийся внезапному нападению, Маюри теряет память, а Рукия Кучики получает странное письмо. Придя в место указанное в послании, Рукия также подвергается нападению и теряет память. В то же время все забывают о её существовании. Тем временем, Ичиго Куросаки в человеческом мире чувствует опасность и на некоторое время забывает Рукию. Вспомнив о ней, отправляется в магазин Кискэ Урахары, который полностью забыл Рукию, но тем не менее, помогает им переправиться в Сообщество душ.",
+   "poster": {
+    "fullsize": "//imgproxy.yani.tv/posters/full/1636689701.jpg",
+    "big": "//imgproxy.yani.tv/posters/full/1636689701.jpg",
+    "small": "//imgproxy.yani.tv/posters/full/1636689701.jpg",
+    "medium": "//imgproxy.yani.tv/posters/full/1636689701.jpg",
+    "huge": "//imgproxy.yani.tv/posters/full/1636689701.jpg",
+    "mega": "//imgproxy.yani.tv/posters/full/1636689701.jpg"
+   },
+   "title": "Блич: Уходя в пустоту — я зову тебя по имени",
+   "anime_url": "blich-fil-m-tretij",
+   "anime_id": 93,
+   "rating": {
+    "average": 7.84026622250257,
+    "counters": 601,
+    "kp_rating": 7.6,
+    "anidub_rating": 0,
+    "myanimelist_rating": 7.5,
+    "worldart_rating": 8,
+    "shikimori_rating": 7.56726196766353
+   },
+   "genres": [
+    {
+     "title": "Сёнэн",
+     "url": "/catalog/category/senen",
+     "id": 8,
+     "alias": "senen"
+    },
+    {
+     "title": "Приключения",
+     "url": "/catalog/category/priklyucheniya",
+     "id": 32,
+     "alias": "priklyucheniya"
+    },
+    {
+     "title": "Фэнтези",
+     "url": "/catalog/category/fentezi",
+     "id": 42,
+     "alias": "fentezi"
+    },
+    {
+     "title": "Экшен",
+     "url": "/catalog/category/ekshen",
+     "id": 63,
+     "alias": "ekshen"
+    }
+   ],
+   "year": 2008,
+   "min_age": {
+    "value": 3,
+    "title_long": "PG-13 (от 13 лет)",
+    "title": "PG-13"
+   },
+   "views": 91975,
+   "season": 4,
+   "anime_status": {
+    "value": 0,
+    "title": "вышел",
+    "alias": "released",
+    "class": ""
+   },
+   "type": {
+    "name": "Полнометражный фильм",
+    "value": 2,
+    "shortname": "п/ф",
+    "alias": "movie"
+   },
+   "remote_ids": {
+    "worldart_id": 6990,
+    "shikimori_id": 4835,
+    "anidub_id": 0,
+    "anilibria_alias": "",
+    "myanimelist_id": 4835,
+    "kp_id": 433804,
+    "worldart_type": "animation",
+    "sr_id": 0
+   },
+   "top": {
+    "category": 458,
+    "global": 2512
+   },
+   "blocked_in": [
+    ""
+   ]
+  },
+  {
+   "description": "Из-за того что Сори вступилась за друга, она стала мишенью для травли и была вынуждена перевестись в сельскую школу. Не вписавшись в новую обстановку и замкнувшись в себе, однажды она находит в парте загадочное письмо. В нём были подсказки, как освоиться в новой школе, и таинственная фраза: «Попробуй найти продолжение». Следуя этим словам, она встречает грубоватого одноклассника Дон Суна. Вместе с ним, который, как выясняется, знает отправителя, они начинают искать продолжение письма, и постепенно раскрывается «истинное послание», заключённое в нём.",
+   "poster": {
+    "fullsize": "//imgproxy.yani.tv/posters/full/1636963355.jpg",
+    "big": "//imgproxy.yani.tv/posters/full/1636963355.jpg",
+    "small": "//imgproxy.yani.tv/posters/full/1636963355.jpg",
+    "medium": "//imgproxy.yani.tv/posters/full/1636963355.jpg",
+    "huge": "//imgproxy.yani.tv/posters/full/1636963355.jpg",
+    "mega": "//imgproxy.yani.tv/posters/full/1636963355.jpg"
+   },
+   "title": "Твоё письмо",
+   "anime_url": "tvoe-pismo",
+   "anime_id": 15192,
+   "rating": {
+    "average": 8.18032786885246,
+    "counters": 61,
+    "kp_rating": 0,
+    "anidub_rating": 0,
+    "myanimelist_rating": 7.71,
+    "worldart_rating": 0,
+    "shikimori_rating": 7.59817351598174
+   },
+   "genres": [
+    {
+     "title": "Детектив",
+     "url": "/catalog/category/detektiv",
+     "id": 14,
+     "alias": "detektiv"
+    },
+    {
+     "title": "Драма",
+     "url": "/catalog/category/drama",
+     "id": 15,
+     "alias": "drama"
+    },
+    {
+     "title": "Приключения",
+     "url": "/catalog/category/priklyucheniya",
+     "id": 32,
+     "alias": "priklyucheniya"
+    },
+    {
+     "title": "Школьная жизнь",
+     "url": "/catalog/category/shkola",
+     "id": 95,
+     "alias": "shkola"
+    },
+    {
+     "title": "Не японское",
+     "url": "/catalog/category/ne-yaponskoe",
+     "id": 101,
+     "alias": "ne-yaponskoe"
+    }
+   ],
+   "year": 2025,
+   "min_age": {
+    "value": 3,
+    "title_long": "PG-13 (от 13 лет)",
+    "title": "PG-13"
+   },
+   "views": 34619,
+   "season": 4,
+   "anime_status": {
+    "value": 0,
+    "title": "вышел",
+    "alias": "released",
+    "class": ""
+   },
+   "type": {
+    "name": "Полнометражный фильм",
+    "value": 2,
+    "shortname": "п/ф",
+    "alias": "movie"
+   },
+   "remote_ids": {
+    "worldart_id": 127816,
+    "shikimori_id": 60020,
+    "anidub_id": 0,
+    "anilibria_alias": "",
+    "myanimelist_id": 60020,
+    "kp_id": 8664712,
+    "worldart_type": "cinema",
+    "sr_id": 0
+   },
+   "top": {
+    "category": 193,
+    "global": 1164
+   },
+   "blocked_in": []
+  },
+  {
+   "description": "Видеоклип, вошедший в дебютный сингл из аниме-сериала «Живая любовь! Сияние!!», в исполнении группы «Aqours».\n",
+   "poster": {
+    "fullsize": "//imgproxy.yani.tv/posters/full/1636670218.jpg",
+    "big": "//imgproxy.yani.tv/posters/full/1636670218.jpg",
+    "small": "//imgproxy.yani.tv/posters/full/1636670218.jpg",
+    "medium": "//imgproxy.yani.tv/posters/full/1636670218.jpg",
+    "huge": "//imgproxy.yani.tv/posters/full/1636670218.jpg",
+    "mega": "//imgproxy.yani.tv/posters/full/1636670218.jpg"
+   },
+   "title": "Ярко ли сияет твое сердце?",
+   "anime_url": "yarko-li-siyaet-tvoe-serdce",
+   "anime_id": 1686,
+   "rating": {
+    "average": 6.53623188340579,
+    "counters": 69,
+    "kp_rating": 7.4,
+    "anidub_rating": 0,
+    "myanimelist_rating": 7.3,
+    "worldart_rating": 5.7,
+    "shikimori_rating": 7.2621359223301
+   },
+   "genres": [
+    {
+     "title": "Музыка",
+     "url": "/catalog/category/muzyka",
+     "id": 79,
+     "alias": "muzyka"
+    }
+   ],
+   "year": 2015,
+   "min_age": {
+    "value": 3,
+    "title_long": "PG-13 (от 13 лет)",
+    "title": "PG-13"
+   },
+   "views": 28162,
+   "season": 4,
+   "anime_status": {
+    "value": 0,
+    "title": "вышел",
+    "alias": "released",
+    "class": ""
+   },
+   "type": {
+    "name": "Спешл",
+    "value": 5,
+    "shortname": "спешл",
+    "alias": "special"
+   },
+   "remote_ids": {
+    "worldart_id": 8642,
+    "shikimori_id": 31780,
+    "anidub_id": 0,
+    "anilibria_alias": "",
+    "myanimelist_id": 31780,
+    "kp_id": 882273,
+    "worldart_type": "animation",
+    "sr_id": 0
+   },
+   "top": {
+    "category": 0,
+    "global": 8205
+   },
+   "blocked_in": [
+    ""
+   ]
+  },
+  {
+   "description": "Косэй Арима отличается от своих сверстников тем, что очень любит музыку. Он профессионально играет на фортепиано, выигрывает все детские конкурсы, поэтому о нем знали все начинающие музыканты. Мама Косэя работала его же тренером и наставником. После того, как она неожиданно скончалась, Косэй изменился полностью. У него произошел нервный срыв и он не мог уже играть так, как играл раньше. Он перестал чувствовать музыку. Казалось, что все вокруг такое пустое, такое безразличное. Все знали, что этот парень безумно талантлив, что у него отличный слух, но сейчас будто бы что-то произошло не то. Спустя несколько лет, Косэй не притрагивается к пианино. Мир ему был мерзок, все такое серое и монотонное. Одна радость оставалась - друзья Тсубаки и Ватари радовали главного героя.\nОднажды парень встречает прекрасной красоты девушку Каори. Она оказывается скрипачкой не менее талантливой, чем в свое время главный герой этой истории. Ариме показалось, что игра этой девушки, что ее музыка отражает душу парня. Каори хочет помочь вернутся Косею в музыкальный мир и снова почувствовать музыку... ",
+   "poster": {
+    "fullsize": "//imgproxy.yani.tv/posters/full/1636924738.jpg",
+    "big": "//imgproxy.yani.tv/posters/full/1636924738.jpg",
+    "small": "//imgproxy.yani.tv/posters/full/1636924738.jpg",
+    "medium": "//imgproxy.yani.tv/posters/full/1636924738.jpg",
+    "huge": "//imgproxy.yani.tv/posters/full/1636924738.jpg",
+    "mega": "//imgproxy.yani.tv/posters/full/1636924738.jpg"
+   },
+   "title": "Твоя апрельская ложь",
+   "anime_url": "tvoya-aprel-skaya-lozh",
+   "anime_id": 1464,
+   "rating": {
+    "average": 8.63586305919395,
+    "counters": 4177,
+    "kp_rating": 8.4,
+    "anidub_rating": 0,
+    "myanimelist_rating": 8.64,
+    "worldart_rating": 8.6,
+    "shikimori_rating": 8.58730158730159
+   },
+   "genres": [
+    {
+     "title": "Сёнэн",
+     "url": "/catalog/category/senen",
+     "id": 8,
+     "alias": "senen"
+    },
+    {
+     "title": "Драма",
+     "url": "/catalog/category/drama",
+     "id": 15,
+     "alias": "drama"
+    },
+    {
+     "title": "Комедия",
+     "url": "/catalog/category/komediya",
+     "id": 16,
+     "alias": "komediya"
+    },
+    {
+     "title": "Романтика",
+     "url": "/catalog/category/romantika",
+     "id": 33,
+     "alias": "romantika"
+    },
+    {
+     "title": "Любовный треугольник",
+     "url": "/catalog/category/lyubovnyj-treugol-nik",
+     "id": 34,
+     "alias": "lyubovnyj-treugol-nik"
+    },
+    {
+     "title": "Искусство",
+     "url": "/catalog/category/iskusstvo",
+     "id": 78,
+     "alias": "iskusstvo"
+    },
+    {
+     "title": "Музыка",
+     "url": "/catalog/category/muzyka",
+     "id": 79,
+     "alias": "muzyka"
+    },
+    {
+     "title": "Школьная жизнь",
+     "url": "/catalog/category/shkola",
+     "id": 95,
+     "alias": "shkola"
+    }
+   ],
+   "year": 2014,
+   "min_age": {
+    "value": 3,
+    "title_long": "PG-13 (от 13 лет)",
+    "title": "PG-13"
+   },
+   "views": 945839,
+   "season": 4,
+   "anime_status": {
+    "value": 0,
+    "title": "вышел",
+    "alias": "released",
+    "class": ""
+   },
+   "type": {
+    "name": "Сериал",
+    "value": 1,
+    "shortname": "ТВ",
+    "alias": "tv"
+   },
+   "remote_ids": {
+    "worldart_id": 2295,
+    "shikimori_id": 23273,
+    "anidub_id": 0,
+    "anilibria_alias": "",
+    "myanimelist_id": 23273,
+    "kp_id": 846825,
+    "worldart_type": "animation",
+    "sr_id": 0
+   },
+   "top": {
+    "category": 98,
+    "global": 142
+   },
+   "blocked_in": [
+    ""
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "status": "success",
+ "data": [
+  {
+   "name": "Твоё письмо",
+   "original_name": "Yeonui pyeonji",
+   "alternative_name": "Yeon-ui Pyeonji / Your Letter",
+   "year": 2025,
+   "id_kp": 8664712,
+   "alternative_id_kp": null,
+   "id_imdb": "tt38266673",
+   "id_tmdb": 717787,
+   "id_world_art": 127816,
+   "token_movie": "7bd092ee3df8025f1c28534400dd9c",
+   "date": "2026-11-04 14:16:35",
+   "country": "Корея Южная",
+   "category": "Аниме",
+   "genre": "мультфильм, драма",
+   "actors": "Ли Су-хён, Ким Мин-джу, Мин Сын-у, Нам До-хён",
+   "directors": "Ким Ён-хван",
+   "producers": null,
+   "premiere_ru": null,
+   "premiere": "2025-07-05",
+   "age_restrictions": null,
+   "rating_mpaa": null,
+   "rating_kp": null,
+   "rating_imdb": 7.2,
+   "time": "01:36",
+   "tagline": null,
+   "poster": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10835644/01e31f4f-ca36-4b57-bcba-c39eba0eb1a0/600x900",
+   "description": "Школьница, над которой издевались одноклассники, переводится в сельскую школу и находит письмо от ученика, раньше сидевшего за её партой.",
+   "last_season": null,
+   "last_episode": null,
+   "iframe": "https://play.hideogenius.com/?token_movie=7bd092ee3df8025f1c28534400dd9c&token=fixturealloha00000000000000000",
+   "iframe_trailer": null,
+   "category_id": 3,
+   "quality": "WEBRip",
+   "translation": "Субтитры, Инь Ян Войс",
+   "translation_iframe": {
+    "79": {
+     "name": "Субтитры",
+     "quality": "WEBRip",
+     "iframe": "https://play.hideogenius.com/?token_movie=7bd092ee3df8025f1c28534400dd9c&translation=79&token=fixturealloha00000000000000000",
+     "adv": false
+    },
+    "346": {
+     "name": "Инь Ян Войс",
+     "quality": "WEBRip",
+     "iframe": "https://play.hideogenius.com/?token_movie=7bd092ee3df8025f1c28534400dd9c&translation=346&token=fixturealloha00000000000000000",
+     "adv": false
+    }
+   },
+   "lgbt": false,
+   "uhd": false
+  },
+  {
+   "name": "Противостояние святого: Война за истребление небожителей",
+   "original_name": "Xian Ni Juchang Ban: Shi Xian Zhi Zhan",
+   "alternative_name": "Xian Ni Movie: Shi Xian Zhi Zhan / Renegade Immortal Movie: Slaying the Blood Progenitor",
+   "year": 2026,
+   "id_kp": null,
+   "alternative_id_kp": null,
+   "id_imdb": "tt47867242",
+   "id_tmdb": 1599191,
+   "id_world_art": 132012,
+   "token_movie": "e872f76d6950890f59c80ad8d4b8ce",
+   "date": "2026-10-06 13:02:09",
+   "country": null,
+   "category": "Аниме",
+   "genre": null,
+   "actors": null,
+   "directors": null,
+   "producers": null,
+   "premiere_ru": null,
+   "premiere": null,
+   "age_restrictions": null,
+   "rating_mpaa": null,
+   "rating_kp": null,
+   "rating_imdb": null,
+   "time": null,
+   "tagline": null,
+   "poster": null,
+   "description": null,
+   "last_season": null,
+   "last_episode": null,
+   "iframe": "https://play.hideogenius.com/?token_movie=e872f76d6950890f59c80ad8d4b8ce&token=fixturealloha00000000000000000",
+   "iframe_trailer": null,
+   "category_id": 3,
+   "quality": "WEBRip",
+   "translation": "RuChiMe, AniStar",
+   "translation_iframe": {
+    "330": {
+     "name": "RuChiMe",
+     "quality": "WEBRip",
+     "iframe": "https://play.hideogenius.com/?token_movie=e872f76d6950890f59c80ad8d4b8ce&translation=330&token=fixturealloha00000000000000000",
+     "adv": false
+    },
+    "158": {
+     "name": "AniStar",
+     "quality": "WEBRip",
+     "iframe": "https://play.hideogenius.com/?token_movie=e872f76d6950890f59c80ad8d4b8ce&translation=158&token=fixturealloha00000000000000000",
+     "adv": false
+    }
+   },
+   "lgbt": false,
+   "uhd": true
+  }
+ ],
+ "next_page": null,
+ "prev_page": null
+}

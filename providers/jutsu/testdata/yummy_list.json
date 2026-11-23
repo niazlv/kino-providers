@@ -1,0 +1,434 @@
+{
+ "response": [
+  {
+   "description": "Фука — неуклюжая принцесса, прозванная «Ведьмой-неудачницей». Случайно сняв печать с древнего браслета, она пробуждает Тёмную Ведьму, угрожающую миру. Чтобы исправить ошибку, Фука и её друзья Титосэ и Карин отправляются в опасное путешествие, где им предстоит сразиться со злом и обрести веру в себя.",
+   "poster": {
+    "fullsize": "//imgproxy.yani.tv/posters/full/1636667988.jpg",
+    "big": "//imgproxy.yani.tv/posters/full/1636667988.jpg",
+    "small": "//imgproxy.yani.tv/posters/full/1636667988.jpg",
+    "medium": "//imgproxy.yani.tv/posters/full/1636667988.jpg",
+    "huge": "//imgproxy.yani.tv/posters/full/1636667988.jpg",
+    "mega": "//imgproxy.yani.tv/posters/full/1636667988.jpg"
+   },
+   "title": "Ведьма-неудачница: Фука и тёмная ведьма",
+   "anime_url": "22-7",
+   "anime_id": 1,
+   "rating": {
+    "average": 6.32812499956249,
+    "counters": 64,
+    "kp_rating": 0,
+    "anidub_rating": 0,
+    "myanimelist_rating": 6.26,
+    "worldart_rating": 5.8,
+    "shikimori_rating": 6.26428571428571
+   },
+   "genres": [
+    {
+     "title": "Приключения",
+     "url": "/catalog/category/priklyucheniya",
+     "id": 32,
+     "alias": "priklyucheniya"
+    },
+    {
+     "title": "Фэнтези",
+     "url": "/catalog/category/fentezi",
+     "id": 42,
+     "alias": "fentezi"
+    },
+    {
+     "title": "Ведьмы",
+     "url": "/catalog/category/ved-my",
+     "id": 47,
+     "alias": "ved-my"
+    }
+   ],
+   "year": 2023,
+   "min_age": {
+    "value": 3,
+    "title_long": "PG-13 (от 13 лет)",
+    "title": "PG-13"
+   },
+   "views": 60570,
+   "season": 1,
+   "anime_status": {
+    "value": 0,
+    "title": "вышел",
+    "alias": "released",
+    "class": ""
+   },
+   "type": {
+    "name": "Короткометражный фильм",
+    "value": 3,
+    "shortname": "к/ф",
+    "alias": "short-movie"
+   },
+   "remote_ids": {
+    "worldart_id": 11084,
+    "shikimori_id": 51404,
+    "anidub_id": 0,
+    "anilibria_alias": "",
+    "myanimelist_id": 51404,
+    "kp_id": 5002977,
+    "worldart_type": "animation",
+    "sr_id": 0
+   },
+   "top": {
+    "category": 1220,
+    "global": 8432
+   },
+   "blocked_in": [
+    ""
+   ]
+  },
+  {
+   "description": "Что происходит, когда два человека любят друг друга, однако судьбой им не уготовано быть вместе? Такаки Тоно с детства был близок с Акари Синохарой, но в средней школе из-за переезда семьи Акари в другой город дети вынуждены прекратить совместное времяпровождение и свести общение к телефонным разговорам и переписке, дав обещание поддерживать связь и в будущем. Однако время и жизнь порознь проложили между их сердцами расстояние гораздо больше территориального...\n\n«Пять сантиметров в секунду» — это романтическая драма, уделяющая основное внимание обыденной и суровой реальности отношений на расстоянии. Застрявшие в прошлом, неспособные заполнить пустоту воспоминаний из детства новыми, Такаки и Акари остаётся лишь цепляться за надежду встретиться снова, влача унылые будни, причиняя боль себе и окружающим их людям в ожидании этого дня.",
+   "poster": {
+    "fullsize": "//imgproxy.yani.tv/posters/full/1636668103.jpg",
+    "big": "//imgproxy.yani.tv/posters/full/1636668103.jpg",
+    "small": "//imgproxy.yani.tv/posters/full/1636668103.jpg",
+    "medium": "//imgproxy.yani.tv/posters/full/1636668103.jpg",
+    "huge": "//imgproxy.yani.tv/posters/full/1636668103.jpg",
+    "mega": "//imgproxy.yani.tv/posters/full/1636668103.jpg"
+   },
+   "title": "5 сантиметров в секунду",
+   "anime_url": "5-santimetrov-v-sekundu",
+   "anime_id": 2,
+   "rating": {
+    "average": 7.76142131934183,
+    "counters": 3546,
+    "kp_rating": 7.8,
+    "anidub_rating": 0,
+    "myanimelist_rating": 7.55,
+    "worldart_rating": 8.8,
+    "shikimori_rating": 7.73995442759488
+   },
+   "genres": [
+    {
+     "title": "Сэйнэн",
+     "url": "/catalog/category/sejnen",
+     "id": 10,
+     "alias": "sejnen"
+    },
+    {
+     "title": "Драма",
+     "url": "/catalog/category/drama",
+     "id": 15,
+     "alias": "drama"
+    },
+    {
+     "title": "Романтика",
+     "url": "/catalog/category/romantika",
+     "id": 33,
+     "alias": "romantika"
+    },
+    {
+     "title": "Повседневность",
+     "url": "/catalog/category/povsednevnost",
+     "id": 86,
+     "alias": "povsednevnost"
+    },
+    {
+     "title": "Школьная жизнь",
+     "url": "/catalog/category/shkola",
+     "id": 95,
+     "alias": "shkola"
+    }
+   ],
+   "year": 2007,
+   "min_age": {
+    "value": 3,
+    "title_long": "PG-13 (от 13 лет)",
+    "title": "PG-13"
+   },
+   "views": 410348,
+   "season": 2,
+   "anime_status": {
+    "value": 0,
+    "title": "вышел",
+    "alias": "released",
+    "class": ""
+   },
+   "type": {
+    "name": "Полнометражный фильм",
+    "value": 2,
+    "shortname": "п/ф",
+    "alias": "movie"
+   },
+   "remote_ids": {
+    "worldart_id": 5956,
+    "shikimori_id": 1689,
+    "anidub_id": 0,
+    "anilibria_alias": "",
+    "myanimelist_id": 1689,
+    "kp_id": 280961,
+    "worldart_type": "animation",
+    "sr_id": 0
+   },
+   "top": {
+    "category": 1052,
+    "global": 6482
+   },
+   "blocked_in": [
+    ""
+   ]
+  },
+  {
+   "description": "В центре сюжета как обычно простой школьник-подросток. Зовут его Хидеки Нишимура. Однажды он сделал предложение руки и сердца одной красавице в онлайн-игре. Но как оказалось, за этим милым девичьим личиком скрывался не такой уж очаровательный парень. Переполненный горечью и гневом, главный герой дал себе отчаянную клятву никогда не доверять прекрасному полу в онлайн-играх. Однако, спустя определенное время предложение получит уже наш герой Хидеки. А сделает его вполне себе реальная и ну очень красивая старшеклассница Ако Тамаки. Что из всего этого выйдет?",
+   "poster": {
+    "fullsize": "//imgproxy.yani.tv/posters/full/1636763466.jpg",
+    "big": "//imgproxy.yani.tv/posters/full/1636763466.jpg",
+    "small": "//imgproxy.yani.tv/posters/full/1636763466.jpg",
+    "medium": "//imgproxy.yani.tv/posters/full/1636763466.jpg",
+    "huge": "//imgproxy.yani.tv/posters/full/1636763466.jpg",
+    "mega": "//imgproxy.yani.tv/posters/full/1636763466.jpg"
+   },
+   "title": "А ты думал, что твоя жена в онлайн-игре на самом деле не девушка?",
+   "anime_url": "a-ty-dumal-chto-tvoya-zhena-v-onlajn-igre-na-samom-dele-ne-devushka",
+   "anime_id": 3,
+   "rating": {
+    "average": 6.65123788942093,
+    "counters": 1858,
+    "kp_rating": 6.1,
+    "anidub_rating": 0,
+    "myanimelist_rating": 6.65,
+    "worldart_rating": 7.1,
+    "shikimori_rating": 6.66832111299116
+   },
+   "genres": [
+    {
+     "title": "Сёнэн",
+     "url": "/catalog/category/senen",
+     "id": 8,
+     "alias": "senen"
+    },
+    {
+     "title": "Этти",
+     "url": "/catalog/category/etti",
+     "id": 11,
+     "alias": "etti"
+    },
+    {
+     "title": "Комедия",
+     "url": "/catalog/category/komediya",
+     "id": 16,
+     "alias": "komediya"
+    },
+    {
+     "title": "Романтика",
+     "url": "/catalog/category/romantika",
+     "id": 33,
+     "alias": "romantika"
+    },
+    {
+     "title": "Школьная жизнь",
+     "url": "/catalog/category/shkola",
+     "id": 95,
+     "alias": "shkola"
+    },
+    {
+     "title": "Игры",
+     "url": "/catalog/category/igry",
+     "id": 104,
+     "alias": "igry"
+    }
+   ],
+   "year": 2016,
+   "min_age": {
+    "value": 3,
+    "title_long": "PG-13 (от 13 лет)",
+    "title": "PG-13"
+   },
+   "views": 355710,
+   "season": 2,
+   "anime_status": {
+    "value": 0,
+    "title": "вышел",
+    "alias": "released",
+    "class": ""
+   },
+   "type": {
+    "name": "Сериал",
+    "value": 1,
+    "shortname": "ТВ",
+    "alias": "tv"
+   },
+   "remote_ids": {
+    "worldart_id": 8431,
+    "shikimori_id": 31404,
+    "anidub_id": 0,
+    "anilibria_alias": "netoge-no-yome-wa-onnanoko-ja-nai-to-omotta",
+    "myanimelist_id": 31404,
+    "kp_id": 988147,
+    "worldart_type": "animation",
+    "sr_id": 90
+   },
+   "top": {
+    "category": 4205,
+    "global": 10435
+   },
+   "blocked_in": [
+    ""
+   ]
+  },
+  {
+   "description": "Компания «Манкай» далека от тех славных дней, когда она была исключительно мужским театром. Осталась только одна участница, а на пороге стоят сборщики долгов, поэтому неудивительно, что Изуми Тачибана оказывается в безвыходной ситуации, когда она смело противостоит ростовщикам из якудза, обещая вернуть театр своего отца в центр внимания. Возможно, ей удастся набрать достаточно талантливых людей, но смогут ли они стать актерами, которые ей нужны?",
+   "poster": {
+    "fullsize": "//imgproxy.yani.tv/posters/full/1606840276.jpg",
+    "big": "//imgproxy.yani.tv/posters/full/1606840276.jpg",
+    "small": "//imgproxy.yani.tv/posters/full/1606840276.jpg",
+    "medium": "//imgproxy.yani.tv/posters/full/1606840276.jpg",
+    "huge": "//imgproxy.yani.tv/posters/full/1606840276.jpg",
+    "mega": "//imgproxy.yani.tv/posters/full/1606840276.jpg"
+   },
+   "title": "A3! Осень и зима",
+   "anime_url": "a3-osen-i-zima",
+   "anime_id": 4,
+   "rating": {
+    "average": 6.76271186418644,
+    "counters": 59,
+    "kp_rating": 0,
+    "anidub_rating": 0,
+    "myanimelist_rating": 7.24,
+    "worldart_rating": 5.2,
+    "shikimori_rating": 7.36949152542373
+   },
+   "genres": [
+    {
+     "title": "Драма",
+     "url": "/catalog/category/drama",
+     "id": 15,
+     "alias": "drama"
+    },
+    {
+     "title": "Повседневность",
+     "url": "/catalog/category/povsednevnost",
+     "id": 86,
+     "alias": "povsednevnost"
+    }
+   ],
+   "year": 2020,
+   "min_age": {
+    "value": 3,
+    "title_long": "PG-13 (от 13 лет)",
+    "title": "PG-13"
+   },
+   "views": 43904,
+   "season": 4,
+   "anime_status": {
+    "value": 0,
+    "title": "вышел",
+    "alias": "released",
+    "class": ""
+   },
+   "type": {
+    "name": "Сериал",
+    "value": 1,
+    "shortname": "ТВ",
+    "alias": "tv"
+   },
+   "remote_ids": {
+    "worldart_id": 10193,
+    "shikimori_id": 40272,
+    "anidub_id": 0,
+    "anilibria_alias": "",
+    "myanimelist_id": 40272,
+    "kp_id": 1315756,
+    "worldart_type": "animation",
+    "sr_id": 0
+   },
+   "top": {
+    "category": 2836,
+    "global": 7025
+   },
+   "blocked_in": [
+    ""
+   ]
+  },
+  {
+   "description": "Театр «Манкай» находится на грани разорения, накопив множество долгов после исчезновения прошлого руководителя. Главная героиня — Идзуми Татибана, дочь предыдущего руководителя, берёт на себя организацию работы театра и его восстановление. Чтобы театр приносил доход, на его сцене должны по очереди ставить спектакли четыре труппы, носящие названия в честь четырёх времён года. Якудза ставят Татибане условие, что театр не будет закрыт, только в случае, если получится собрать минимум по пять актёров для каждой труппы и поставить с ними представления, что наберут полный зал в конце показа, а также выплатить весь долг до конца года.",
+   "poster": {
+    "fullsize": "//imgproxy.yani.tv/posters/full/1636801827.jpg",
+    "big": "//imgproxy.yani.tv/posters/full/1636801827.jpg",
+    "small": "//imgproxy.yani.tv/posters/full/1636801827.jpg",
+    "medium": "//imgproxy.yani.tv/posters/full/1636801827.jpg",
+    "huge": "//imgproxy.yani.tv/posters/full/1636801827.jpg",
+    "mega": "//imgproxy.yani.tv/posters/full/1636801827.jpg"
+   },
+   "title": "A3! Весна и лето",
+   "anime_url": "a3-vesna-i-leto",
+   "anime_id": 5,
+   "rating": {
+    "average": 7.23437499999999,
+    "counters": 64,
+    "kp_rating": 0,
+    "anidub_rating": 0,
+    "myanimelist_rating": 7.09,
+    "worldart_rating": 5,
+    "shikimori_rating": 7.02952755905512
+   },
+   "genres": [
+    {
+     "title": "Бисёнэн",
+     "url": "/catalog/category/bisenen",
+     "id": 2,
+     "alias": "bisenen"
+    },
+    {
+     "title": "Драма",
+     "url": "/catalog/category/drama",
+     "id": 15,
+     "alias": "drama"
+    },
+    {
+     "title": "Искусство",
+     "url": "/catalog/category/iskusstvo",
+     "id": 78,
+     "alias": "iskusstvo"
+    },
+    {
+     "title": "Повседневность",
+     "url": "/catalog/category/povsednevnost",
+     "id": 86,
+     "alias": "povsednevnost"
+    }
+   ],
+   "year": 2020,
+   "min_age": {
+    "value": 3,
+    "title_long": "PG-13 (от 13 лет)",
+    "title": "PG-13"
+   },
+   "views": 42148,
+   "season": 1,
+   "anime_status": {
+    "value": 0,
+    "title": "вышел",
+    "alias": "released",
+    "class": ""
+   },
+   "type": {
+    "name": "Сериал",
+    "value": 1,
+    "shortname": "ТВ",
+    "alias": "tv"
+   },
+   "remote_ids": {
+    "worldart_id": 9976,
+    "shikimori_id": 39184,
+    "anidub_id": 0,
+    "anilibria_alias": "",
+    "myanimelist_id": 39184,
+    "kp_id": 1315756,
+    "worldart_type": "animation",
+    "sr_id": 0
+   },
+   "top": {
+    "category": 2214,
+    "global": 4873
+   },
+   "blocked_in": [
+    ""
+   ]
+  }
+ ]
+}

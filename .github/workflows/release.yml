@@ -1,0 +1,175 @@
+# Полный релиз kino (niazlv/kino-providers): ядро нужной версии + площадки
+# отсюда. Серверные образы kino-full-* для amd64 и arm64 и APK ru.sorewa.kino
+# с локальным движком и всеми площадками («на этом устройстве» — без сервера).
+#
+#   тег v*        — сборка и выпуск: образы в ghcr.io, APK в GitHub Release;
+#   вручную       — только сборка (проверка), артефакт — у прогона.
+#
+# Версии ядра и утилиты загрузки — .github/core.ref и
+# .github/kinopub-downloader.ref (их пишет публикация вместе со снимком).
+# Сборки секретов не видят; подпись — задание publish в окружении release с
+# ручным подтверждением, ключ — секреты окружения (scripts/setup-release-keys.sh
+# в приватном репозитории). Запасных токенов площадок здесь нет: в публичной
+# сборке площадки берут их со своих страниц.
+name: Релиз
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  RELEASE: ${{ startsWith(github.ref, 'refs/tags/v') }}
+
+jobs:
+  server:
+    name: Серверные образы
+    if: github.repository == 'niazlv/kino-providers'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: src}
+      - name: Версии ядра и утилиты
+        id: refs
+        run: |
+          echo "core=$(cat src/.github/core.ref)" >> "$GITHUB_OUTPUT"
+          echo "kd=$(cat src/.github/kinopub-downloader.ref)" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with: {repository: niazlv/kino, ref: '${{ steps.refs.outputs.core }}', path: kino}
+      - uses: actions/checkout@v4
+        with: {repository: niazlv/kinopub-downloader, ref: '${{ steps.refs.outputs.kd }}', path: kinopub-downloader}
+      - name: Полное дерево
+        run: |
+          src/scripts/assemble.sh kino
+          cp kino/deploy/dockerignore-parent.txt .dockerignore
+      - uses: docker/setup-qemu-action@v3
+      - uses: docker/setup-buildx-action@v3
+      - if: env.RELEASE == 'true'
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Сборка (по тегу — и публикация)
+        env:
+          OWNER: ${{ github.repository_owner }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          if [[ "$RELEASE" == true ]]; then plat=linux/amd64,linux/arm64; out=(--push)
+          else plat=linux/amd64; out=(--output type=cacheonly); fi
+          build() { # имя, Dockerfile, аргументы сборки...
+            local name=$1 file=$2; shift 2
+            local tags=()
+            [[ "$RELEASE" == true ]] && tags=(-t "ghcr.io/$OWNER/kino-full-$name:$TAG" -t "ghcr.io/$OWNER/kino-full-$name:latest")
+            # Контекст — родительский каталог: ядро (kino/) и утилита рядом.
+            docker buildx build --platform "$plat" -f "$file" --build-arg SRC=kino "$@" "${tags[@]}" \
+              --label "org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY" "${out[@]}" .
+          }
+          for svc in core gateway crawler migrate; do build "$svc" kino/deploy/Dockerfile --build-arg CMD="$svc"; done
+          build web kino/deploy/web.Dockerfile
+
+  android:
+    name: APK (полный, с площадками)
+    if: github.repository == 'niazlv/kino-providers'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: src}
+      - name: Версии ядра и утилиты
+        id: refs
+        run: |
+          echo "core=$(cat src/.github/core.ref)" >> "$GITHUB_OUTPUT"
+          echo "kd=$(cat src/.github/kinopub-downloader.ref)" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with: {repository: niazlv/kino, ref: '${{ steps.refs.outputs.core }}', path: kino}
+      - uses: actions/checkout@v4
+        with: {repository: niazlv/kinopub-downloader, ref: '${{ steps.refs.outputs.kd }}', path: kinopub-downloader}
+      - name: Полное дерево
+        run: src/scripts/assemble.sh kino
+      - uses: actions/setup-go@v5
+        with: {go-version-file: kino/go.mod, cache-dependency-path: kino/go.sum}
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: '21'}
+      - name: Android NDK r27
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "ndk;27.2.12479018" >/dev/null
+          echo "ANDROID_NDK=$ANDROID_HOME/ndk/27.2.12479018" >> "$GITHUB_ENV"
+      - uses: actions/cache@v4
+        with:
+          path: ~/Library/Caches/kino-android
+          key: ffmpeg-n7.1-ndk27-${{ runner.os }}
+      - name: Утилита загрузки, ffmpeg и движок с площадками
+        working-directory: kino
+        env:
+          KINO_JNILIBS: ${{ github.workspace }}/kino/android/app/src/main/jniLibs/arm64-v8a
+        run: |
+          web/apps/android/tools/build-bins.sh all
+          web/apps/android/tools/build-bins.sh engine
+      - name: APK без подписи
+        working-directory: kino/android
+        run: ./gradlew :app:assembleRelease -PkinoUrl= --no-daemon --stacktrace
+      - name: Артефакт
+        run: |
+          set -euo pipefail
+          apk=$(ls ~/Library/Caches/kino-android-native/app/outputs/apk/release/*.apk | head -1)
+          mkdir -p out && cp "$apk" out/kino-unsigned.apk
+      - uses: actions/upload-artifact@v4
+        with: {name: android, path: out/}
+
+  publish:
+    name: Подпись и выпуск
+    needs: [server, android]
+    if: github.repository == 'niazlv/kino-providers' && startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    environment: release
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: art, merge-multiple: true}
+      - name: Подпись APK
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          [[ -n "$KS_B64" ]] || { echo "::error::нет секретов подписи — scripts/setup-release-keys.sh providers"; exit 1; }
+          bt=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          ks=$(mktemp); trap 'rm -f "$ks"' EXIT
+          base64 -d <<<"$KS_B64" >"$ks"
+          "$bt/zipalign" -p -f 4 art/kino-unsigned.apk aligned.apk
+          "$bt/apksigner" sign --ks "$ks" --ks-pass env:KS_PASS --ks-key-alias "$KEY_ALIAS" \
+            --key-pass env:KEY_PASS --out "kino-$TAG.apk" aligned.apk
+          "$bt/apksigner" verify --print-certs "kino-$TAG.apk" | grep -m1 'SHA-256'
+      - name: GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          set -euo pipefail
+          cat >notes.md <<EOF
+          Полная сборка kino: ядро + площадки из этого репозитория.
+
+          **Сервер** — образы для amd64 и arm64:
+          \`ghcr.io/$OWNER/kino-full-core:$TAG\`, \`kino-full-gateway\`, \`kino-full-crawler\`, \`kino-full-migrate\`, \`kino-full-web\`.
+
+          **Android** — \`kino-$TAG.apk\` (пакет ru.sorewa.kino): клиент своего сервера и режим «на этом устройстве» — платформа целиком на телефоне, без сервера. При первом запуске приложение спросит адрес сервера.
+
+          Подключать ли конкретный источник, соблюдать его условия и законы своей страны — решение и ответственность того, кто ставит приложение или сервер.
+          EOF
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --title "kino $TAG (полная сборка)" --notes-file notes.md "kino-$TAG.apk"

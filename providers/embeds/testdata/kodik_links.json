@@ -1,0 +1,25 @@
+{
+ "domain": "animego.fr",
+ "default": 360,
+ "links": {
+  "360": [
+   {
+    "src": "Tg9rjO91HK5hj2fdHOVsjq5rj20dlFVtkvDejO9pHPUdVhM3VrNpVuMbG2M3HK00HOC0TERuHOGbHLHuWBYfUOVtHEHsT2C1VEVqHEZtWOGeVuCgHrCgGEY1HEC2VLM4GhQ1UrUhWrQeUrGeWBM2UrMdUhGeTu1eVLxwjPU6jENciEHtk3YcjBV1WI",
+    "type": "application/x-mpegURL"
+   }
+  ],
+  "480": [
+   {
+    "src": "Tg9rjO91HK5hj2fdHOVsjq5rj20dlFVtkvDejO9pHPUdVhM3VrNpVuMbG2M3HK00HOC0TERuHOGbHLHuWBYfUOVtHEHsT2C1VEVqHEZtWOGeVuCgHrCgGEY1HEC2VLM4GhQ1UrUhWrQeUrGeWBM2UrMdVLoeTu1eVLxwjPU6jENciEHtk3YcjBV1WI",
+    "type": "application/x-mpegURL"
+   }
+  ],
+  "720": [
+   {
+    "src": "Tg9rjO91HK5hj2fdHOVsjq5rj20dlFVtkvDejO9pHPUdVhM3VrNpVuMbG2M3HK00HOC0TERuHOGbHLHuWBYfUOVtHEHsT2C1VEVqHEZtWOGeVuCgHrCgGEY1HEC2VLM4GhQ1UrUhWrQeUrGeWBM2UrMdVhQeTu1eVLxwjPU6jENciEHtk3YcjBV1WI",
+    "type": "application/x-mpegURL"
+   }
+  ]
+ },
+ "ip": "203.0.113.7"
+}

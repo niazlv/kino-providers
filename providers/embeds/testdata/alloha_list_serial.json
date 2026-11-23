@@ -1,0 +1,73 @@
+{
+ "status": "success",
+ "data": [
+  {
+   "name": "Лабиринт бабочек",
+   "original_name": "El laberinto de las mariposas",
+   "alternative_name": null,
+   "year": 2026,
+   "id_kp": 14772580,
+   "alternative_id_kp": null,
+   "id_imdb": "tt38781281",
+   "id_tmdb": 305487,
+   "id_world_art": null,
+   "token_movie": "3bbf8f5f4e3b2821dd6d10e9063f92",
+   "date": "2026-11-14 20:03:51",
+   "country": "Испания, Италия",
+   "category": "Сериал",
+   "genre": "триллер, мелодрама",
+   "actors": "Джан Яман, Андреа Дуро, Мария де Нати, Феликс Гомес, Пако Тоус, Леандер Вайви, Антонио Хиль-Мартинес, Виктор Клавихо, Michelle Calvó, Хорхе Сукет",
+   "directors": "Альберто Руис Рохо",
+   "producers": "Lele Portas, Эдуардо Галдо",
+   "premiere_ru": null,
+   "premiere": "2026-11-13",
+   "age_restrictions": null,
+   "rating_mpaa": null,
+   "rating_kp": null,
+   "rating_imdb": null,
+   "time": null,
+   "tagline": null,
+   "poster": null,
+   "description": null,
+   "last_season": 1,
+   "last_episode": 1,
+   "iframe": "https://play.hideogenius.com/?token_movie=3bbf8f5f4e3b2821dd6d10e9063f92&token=fixturealloha00000000000000000",
+   "iframe_trailer": null,
+   "category_id": 2,
+   "seasons_count": 1,
+   "seasons": {
+    "1": {
+     "iframe": "https://play.hideogenius.com/?token_movie=3bbf8f5f4e3b2821dd6d10e9063f92&season=1&token=fixturealloha00000000000000000",
+     "season": 1,
+     "episodes": {
+      "1": {
+       "iframe": "https://play.hideogenius.com/?token_movie=3bbf8f5f4e3b2821dd6d10e9063f92&season=1&episode=1&token=fixturealloha00000000000000000",
+       "episode": 1,
+       "translation": {
+        "82": {
+         "translation": "Не требуется",
+         "quality": "WEB-DL",
+         "iframe": "https://play.hideogenius.com/?token_movie=3bbf8f5f4e3b2821dd6d10e9063f92&translation=82&season=1&episode=1&token=fixturealloha00000000000000000"
+        }
+       }
+      }
+     }
+    }
+   },
+   "quality": "WEB-DL",
+   "translation": "Не требуется",
+   "translation_iframe": {
+    "82": {
+     "name": "Не требуется",
+     "quality": "WEB-DL",
+     "iframe": "https://play.hideogenius.com/?token_movie=3bbf8f5f4e3b2821dd6d10e9063f92&translation=82&token=fixturealloha00000000000000000",
+     "adv": true
+    }
+   },
+   "lgbt": false,
+   "uhd": false
+  }
+ ],
+ "next_page": 2,
+ "prev_page": null
+}

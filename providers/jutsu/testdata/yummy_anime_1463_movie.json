@@ -1,0 +1,1047 @@
+{
+ "response": {
+  "duration": 6418,
+  "description": "Мицуха Миямидзу — обычная девушка, уставшая от жизни в провиннции. Её отец, мэр города, ведёт избирательную кампанию, а в семейном синтоистском храме ей приходится прилюдно исполнять древние ритуалы. И она мечтает перебраться из тесного провинциального мирка в большой город.\n\nТаки Татибана — увлекающийся архитектурой старшеклассник, вынужденный работать на полставки, чтобы обеспечивать свою жизнь в Токио. Изнурённый темпом большого города, Татибана мечтает о беззаботной жизни где-нибудь в горах.\n\nОднажды герои обнаруживают, что между ними существует странная и необъяснимая связь. Во сне они меняются телами и проживают жизни друг друга. Но однажды эта способность исчезает так же внезапно, как появилась. Таки решает во что бы то ни стало отыскать Мицуху, но способны ли они узнать друг друга в реальной жизни?",
+  "poster": {
+   "fullsize": "//imgproxy.yani.tv/posters/full/1636668539.jpg",
+   "big": "//imgproxy.yani.tv/posters/full/1636668539.jpg",
+   "small": "//imgproxy.yani.tv/posters/full/1636668539.jpg",
+   "medium": "//imgproxy.yani.tv/posters/full/1636668539.jpg",
+   "huge": "//imgproxy.yani.tv/posters/full/1636668539.jpg",
+   "mega": "//imgproxy.yani.tv/posters/full/1636668539.jpg"
+  },
+  "title": "Твоё имя",
+  "anime_url": "tvoe-imya",
+  "anime_id": 1463,
+  "rating": {
+   "average": 8.96334292434387,
+   "counters": 7993,
+   "kp_rating": 8.4,
+   "shikimori_rating": 8.74463167768994,
+   "anidub_rating": 0,
+   "myanimelist_rating": 8.82,
+   "worldart_rating": 9
+  },
+  "genres": [
+   {
+    "title": "Драма",
+    "url": "/catalog/category/drama",
+    "id": 15,
+    "alias": "drama"
+   },
+   {
+    "title": "Романтика",
+    "url": "/catalog/category/romantika",
+    "id": 33,
+    "alias": "romantika"
+   },
+   {
+    "title": "Школьная жизнь",
+    "url": "/catalog/category/shkola",
+    "id": 95,
+    "alias": "shkola"
+   },
+   {
+    "title": "Сверхъестественное",
+    "url": "/catalog/category/sverh-estestvennoe",
+    "id": 103,
+    "alias": "sverh-estestvennoe"
+   }
+  ],
+  "year": 2016,
+  "min_age": {
+   "value": 3,
+   "title_long": "PG-13 (от 13 лет)",
+   "title": "PG-13"
+  },
+  "views": 639924,
+  "season": 3,
+  "anime_status": {
+   "value": 0,
+   "title": "вышел",
+   "alias": "released",
+   "class": ""
+  },
+  "type": {
+   "name": "Полнометражный фильм",
+   "value": 2,
+   "shortname": "п/ф",
+   "alias": "movie"
+  },
+  "remote_ids": {
+   "worldart_id": 8593,
+   "shikimori_id": 32281,
+   "anidub_id": 0,
+   "anilibria_alias": "kimi-no-na-wa-tvoye-imya",
+   "myanimelist_id": 32281,
+   "kp_id": 958722,
+   "worldart_type": "animation",
+   "sr_id": 0
+  },
+  "top": {
+   "global": 30,
+   "category": 7
+  },
+  "blocked_in": [],
+  "videos": [
+   {
+    "video_id": 489106,
+    "data": {
+     "player": "Плеер Alloha",
+     "dubbing": "Озвучка AniLibria",
+     "player_id": 2
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1677783093,
+    "iframe_url": "//alloha.yani.tv/?token_movie=42f9f12e2a556e47fc29d732ae8815&translation=10&token=fixtureyummy000000000000000000&hidden=translation,season,episode",
+    "index": 18,
+    "skips": {
+     "opening": null,
+     "ending": {
+      "time": 6280,
+      "length": 104
+     }
+    },
+    "views": 1380,
+    "duration": 6404
+   },
+   {
+    "video_id": 261063,
+    "data": {
+     "player": "Плеер Kodik",
+     "dubbing": "Озвучка AniLibria",
+     "player_id": 4
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 0,
+    "iframe_url": "//kodikplayer.com/video/25135/b57cd2903924c3ee1bab0474a2efd8e1/720p?translations=false&only_episode=true&only_season=true",
+    "index": 9,
+    "skips": {
+     "opening": null,
+     "ending": {
+      "time": 6075,
+      "length": 314
+     }
+    },
+    "views": 2710,
+    "duration": 6396
+   },
+   {
+    "video_id": 607304,
+    "data": {
+     "player": "Плеер Kodik",
+     "dubbing": "Озвучка Reanimedia",
+     "player_id": 4
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1702795385,
+    "iframe_url": "//kodikplayer.com/video/98306/b2c7f5de00b3af3f9355d864bd2362ae/720p?translations=false&only_episode=true&only_season=true",
+    "index": 21,
+    "skips": {
+     "opening": null,
+     "ending": {
+      "time": 6326,
+      "length": 49
+     }
+    },
+    "views": 1117,
+    "duration": 6396
+   },
+   {
+    "video_id": 705843,
+    "data": {
+     "player": "Плеер Alloha",
+     "dubbing": "Озвучка Дублированная",
+     "player_id": 2
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1731323177,
+    "iframe_url": "//alloha.yani.tv/?token_movie=42f9f12e2a556e47fc29d732ae8815&translation=66&token=fixtureyummy000000000000000000&hidden=translation,season,episode",
+    "index": 30,
+    "skips": {
+     "opening": null,
+     "ending": {
+      "time": 6086,
+      "length": 299
+     }
+    },
+    "views": 176,
+    "duration": 6404
+   },
+   {
+    "video_id": 682512,
+    "data": {
+     "player": "Плеер Kodik",
+     "dubbing": "Озвучка Дублированная",
+     "player_id": 4
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1724112155,
+    "iframe_url": "//kodikplayer.com/video/34204/89e3a2101a462afdb31f28d133a32880/720p?translations=false&only_episode=true&only_season=true",
+    "index": 28,
+    "skips": {
+     "opening": {
+      "time": 0,
+      "length": 199
+     },
+     "ending": {
+      "time": 6076,
+      "length": 299
+     }
+    },
+    "views": 435,
+    "duration": 6396
+   },
+   {
+    "video_id": 682454,
+    "data": {
+     "player": "Плеер Kodik",
+     "dubbing": "Дубляж Мосфильм",
+     "player_id": 4
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1724096165,
+    "iframe_url": "//kodikplayer.com/video/34204/89e3a2101a462afdb31f28d133a32880/720p?translations=false&only_episode=true&only_season=true",
+    "index": 26,
+    "skips": {
+     "opening": {
+      "time": 0,
+      "length": 204
+     },
+     "ending": {
+      "time": 6081,
+      "length": 294
+     }
+    },
+    "views": 188,
+    "duration": 6396
+   },
+   {
+    "video_id": 682452,
+    "data": {
+     "player": "Плеер Aksor",
+     "dubbing": "Дубляж Мосфильм",
+     "player_id": 1
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1724096165,
+    "iframe_url": "https://player.aksor.tv/video/27158e9c63c21bdda37f14f4a6e90890",
+    "index": 27,
+    "skips": {
+     "opening": null,
+     "ending": {
+      "time": 6354,
+      "length": 24
+     }
+    },
+    "views": 99,
+    "duration": 6396
+   },
+   {
+    "video_id": 1361318,
+    "data": {
+     "player": "Плеер CVH",
+     "dubbing": "Субтитры MedusaSub",
+     "player_id": 3
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1793628714,
+    "iframe_url": "//ru.yummyani.me/iframeCVH.html?dubbing_code=MedusaSub&anime_id=32281&episode=1&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+MedusaSub",
+    "index": 48,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 0,
+    "duration": 6396
+   },
+   {
+    "video_id": 261069,
+    "data": {
+     "player": "Плеер Kodik",
+     "dubbing": "Субтитры MedusaSub",
+     "player_id": 4
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 0,
+    "iframe_url": "//kodikplayer.com/video/91875/013ac13bfd06b08fabaefddce91a7107/720p?translations=false&only_episode=true&only_season=true",
+    "index": 15,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 259,
+    "duration": 6396
+   },
+   {
+    "video_id": 682513,
+    "data": {
+     "player": "Плеер Kodik",
+     "dubbing": "Озвучка Мосфильм",
+     "player_id": 4
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1724112155,
+    "iframe_url": "//kodikplayer.com/video/98307/29de563ded844a24886176ad55beb6ec/720p?translations=false&only_episode=true&only_season=true",
+    "index": 29,
+    "skips": {
+     "opening": null,
+     "ending": {
+      "time": 6078,
+      "length": 299
+     }
+    },
+    "views": 105,
+    "duration": 6396
+   },
+   {
+    "video_id": 1310557,
+    "data": {
+     "player": "Плеер CVH",
+     "dubbing": "Озвучка SHIZA Project",
+     "player_id": 3
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1789133070,
+    "iframe_url": "//ru.yummyani.me/iframeCVH.html?dubbing_code=SHIZA+Project&anime_id=32281&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+SHIZA+Project",
+    "index": 38,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 4,
+    "duration": 6396
+   },
+   {
+    "video_id": 705846,
+    "data": {
+     "player": "Плеер Alloha",
+     "dubbing": "Озвучка SHIZA Project",
+     "player_id": 2
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1731323177,
+    "iframe_url": "//alloha.yani.tv/?token_movie=42f9f12e2a556e47fc29d732ae8815&translation=167&token=fixtureyummy000000000000000000&hidden=translation,season,episode",
+    "index": 33,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 7,
+    "duration": 6404
+   },
+   {
+    "video_id": 431494,
+    "data": {
+     "player": "Плеер Kodik",
+     "dubbing": "Озвучка SHIZA Project",
+     "player_id": 4
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1676226502,
+    "iframe_url": "//kodikplayer.com/video/92797/d63639065b39dc063a69c3e9d82dcb92/720p?translations=false&only_episode=true&only_season=true",
+    "index": 16,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 77,
+    "duration": 6396
+   },
+   {
+    "video_id": 1310556,
+    "data": {
+     "player": "Плеер CVH",
+     "dubbing": "Озвучка AlexFilm",
+     "player_id": 3
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1789133070,
+    "iframe_url": "//ru.yummyani.me/iframeCVH.html?dubbing_code=AlexFilm&anime_id=32281&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AlexFilm",
+    "index": 37,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 1,
+    "duration": 6396
+   },
+   {
+    "video_id": 489105,
+    "data": {
+     "player": "Плеер Alloha",
+     "dubbing": "Озвучка AlexFilm",
+     "player_id": 2
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1677783093,
+    "iframe_url": "//alloha.yani.tv/?token_movie=42f9f12e2a556e47fc29d732ae8815&translation=3&token=fixtureyummy000000000000000000&hidden=translation,season,episode",
+    "index": 17,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 1,
+    "duration": 6404
+   },
+   {
+    "video_id": 261064,
+    "data": {
+     "player": "Плеер Kodik",
+     "dubbing": "Озвучка AlexFilm",
+     "player_id": 4
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 0,
+    "iframe_url": "//kodikplayer.com/video/20648/322de8515166076a5f361d2a5504f4b7/720p?translations=false&only_episode=true&only_season=true",
+    "index": 10,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 43,
+    "duration": 6395
+   },
+   {
+    "video_id": 705845,
+    "data": {
+     "player": "Плеер Alloha",
+     "dubbing": "Субтитры",
+     "player_id": 2
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1731323177,
+    "iframe_url": "//alloha.yani.tv/?token_movie=42f9f12e2a556e47fc29d732ae8815&translation=79&token=fixtureyummy000000000000000000&hidden=translation,season,episode",
+    "index": 32,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 26,
+    "duration": 6404
+   },
+   {
+    "video_id": 1310561,
+    "data": {
+     "player": "Плеер CVH",
+     "dubbing": "Озвучка LE-Production",
+     "player_id": 3
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1789133070,
+    "iframe_url": "//ru.yummyani.me/iframeCVH.html?dubbing_code=LE-Production&anime_id=32281&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+LE-Production",
+    "index": 42,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 0,
+    "duration": 6396
+   },
+   {
+    "video_id": 705848,
+    "data": {
+     "player": "Плеер Alloha",
+     "dubbing": "Озвучка LE-Production",
+     "player_id": 2
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1731323177,
+    "iframe_url": "//alloha.yani.tv/?token_movie=42f9f12e2a556e47fc29d732ae8815&translation=241&token=fixtureyummy000000000000000000&hidden=translation,season,episode",
+    "index": 35,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 0,
+    "duration": 6404
+   },
+   {
+    "video_id": 261067,
+    "data": {
+     "player": "Плеер Kodik",
+     "dubbing": "Озвучка LE-Production",
+     "player_id": 4
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 0,
+    "iframe_url": "//kodikplayer.com/video/45397/351fc77a7fee37c4b83f7ac8a9cc6fcf/720p?translations=false&only_episode=true&only_season=true",
+    "index": 13,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 21,
+    "duration": 6396
+   },
+   {
+    "video_id": 1310558,
+    "data": {
+     "player": "Плеер CVH",
+     "dubbing": "Озвучка STEPonee",
+     "player_id": 3
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1789133070,
+    "iframe_url": "//ru.yummyani.me/iframeCVH.html?dubbing_code=STEPonee&anime_id=32281&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+STEPonee",
+    "index": 39,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 0,
+    "duration": 0
+   },
+   {
+    "video_id": 705847,
+    "data": {
+     "player": "Плеер Alloha",
+     "dubbing": "Озвучка STEPonee",
+     "player_id": 2
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1731323177,
+    "iframe_url": "//alloha.yani.tv/?token_movie=42f9f12e2a556e47fc29d732ae8815&translation=184&token=fixtureyummy000000000000000000&hidden=translation,season,episode",
+    "index": 34,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 0,
+    "duration": 6404
+   },
+   {
+    "video_id": 261065,
+    "data": {
+     "player": "Плеер Kodik",
+     "dubbing": "Озвучка STEPonee",
+     "player_id": 4
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 0,
+    "iframe_url": "//kodikplayer.com/video/20649/db0d895cb7b19c42d3432239045e39bc/720p?translations=false&only_episode=true&only_season=true",
+    "index": 11,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 19,
+    "duration": 6396
+   },
+   {
+    "video_id": 586545,
+    "data": {
+     "player": "Плеер Kodik",
+     "dubbing": "Озвучка Люб. Двухголосый",
+     "player_id": 4
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1697059641,
+    "iframe_url": "//kodikplayer.com/video/11683/9cde7e43c94588da9b045e8dc42ff561/720p?translations=false&only_episode=true&only_season=true",
+    "index": 20,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 17,
+    "duration": 6418
+   },
+   {
+    "video_id": 261068,
+    "data": {
+     "player": "Плеер Kodik",
+     "dubbing": "Озвучка Onibaku",
+     "player_id": 4
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 0,
+    "iframe_url": "//kodikplayer.com/video/51703/b713a5e23aef6ad351d7169d46ab89e8/720p?translations=false&only_episode=true&only_season=true",
+    "index": 14,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 13,
+    "duration": 6396
+   },
+   {
+    "video_id": 654629,
+    "data": {
+     "player": "Плеер Kodik",
+     "dubbing": "Озвучка Inari Studio",
+     "player_id": 4
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1715127455,
+    "iframe_url": "//kodikplayer.com/video/103120/d4911ef86213e14a653587e2906c8f5c/720p?translations=false&only_episode=true&only_season=true",
+    "index": 23,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 8,
+    "duration": 6404
+   },
+   {
+    "video_id": 1310562,
+    "data": {
+     "player": "Плеер CVH",
+     "dubbing": "Озвучка Anything Group",
+     "player_id": 3
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1789133070,
+    "iframe_url": "//ru.yummyani.me/iframeCVH.html?dubbing_code=Anything+Group&anime_id=32281&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+Anything+Group",
+    "index": 43,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 0,
+    "duration": 0
+   },
+   {
+    "video_id": 677103,
+    "data": {
+     "player": "Плеер Kodik",
+     "dubbing": "Озвучка Anything Group",
+     "player_id": 4
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1722343834,
+    "iframe_url": "//kodikplayer.com/video/104947/827d402b0b5bf62eec1f1d7134360f28/720p?translations=false&only_episode=true&only_season=true",
+    "index": 24,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 7,
+    "duration": 6396
+   },
+   {
+    "video_id": 1347529,
+    "data": {
+     "player": "Плеер CVH",
+     "dubbing": "Дубляж Мосфильм-Мастер",
+     "player_id": 3
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1792698342,
+    "iframe_url": "//ru.yummyani.me/iframeCVH.html?dubbing_code=%D0%9C%D0%BE%D1%81%D1%84%D0%B8%D0%BB%D1%8C%D0%BC-%D0%9C%D0%B0%D1%81%D1%82%D0%B5%D1%80&anime_id=32281&episode=1&dubbing=%D0%94%D1%83%D0%B1%D0%BB%D1%8F%D0%B6+%D0%9C%D0%BE%D1%81%D1%84%D0%B8%D0%BB%D1%8C%D0%BC-%D0%9C%D0%B0%D1%81%D1%82%D0%B5%D1%80",
+    "index": 47,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 3,
+    "duration": 6395
+   },
+   {
+    "video_id": 705844,
+    "data": {
+     "player": "Плеер Alloha",
+     "dubbing": "Озвучка Сербин",
+     "player_id": 2
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1731323177,
+    "iframe_url": "//alloha.yani.tv/?token_movie=42f9f12e2a556e47fc29d732ae8815&translation=77&token=fixtureyummy000000000000000000&hidden=translation,season,episode",
+    "index": 31,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 1,
+    "duration": 6404
+   },
+   {
+    "video_id": 1315397,
+    "data": {
+     "player": "Плеер CVH",
+     "dubbing": "Субтитры SubVost",
+     "player_id": 3
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1789142459,
+    "iframe_url": "//ru.yummyani.me/iframeCVH.html?dubbing_code=SubVost&anime_id=32281&episode=1&dubbing=%D0%A1%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D1%8B+SubVost",
+    "index": 46,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 1,
+    "duration": 6388
+   },
+   {
+    "video_id": 1310559,
+    "data": {
+     "player": "Плеер CVH",
+     "dubbing": "Озвучка AniFilm",
+     "player_id": 3
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1789133070,
+    "iframe_url": "//ru.yummyani.me/iframeCVH.html?dubbing_code=AniFilm&anime_id=32281&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+AniFilm",
+    "index": 40,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 0,
+    "duration": 6396
+   },
+   {
+    "video_id": 1310560,
+    "data": {
+     "player": "Плеер CVH",
+     "dubbing": "Озвучка DeadLine Studio",
+     "player_id": 3
+    },
+    "author": {
+     "avatars": {
+      "small": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "big": "//imgproxy.yani.tv/img/no-photo.jpg",
+      "full": "//imgproxy.yani.tv/img/no-photo.jpg"
+     },
+     "roles": []
+    },
+    "number": "1",
+    "date": 1789133070,
+    "iframe_url": "//ru.yummyani.me/iframeCVH.html?dubbing_code=DeadLine+Studio&anime_id=32281&episode=1&dubbing=%D0%9E%D0%B7%D0%B2%D1%83%D1%87%D0%BA%D0%B0+DeadLine+Studio",
+    "index": 41,
+    "skips": {
+     "opening": null,
+     "ending": null
+    },
+    "views": 0,
+    "duration": 0
+   }
+  ],
+  "other_titles": [
+   "Kimi no Na wa.",
+   "Your Name.",
+   "Твоє ім'я",
+   "君の名は"
+  ],
+  "translates": [
+   {
+    "value": 1,
+    "title": "Полное дублирование",
+    "href": "dubbing"
+   },
+   {
+    "value": 4,
+    "title": "Многоголосый",
+    "href": "multivoice"
+   },
+   {
+    "value": 6,
+    "title": "Двухголосый",
+    "href": "duet"
+   },
+   {
+    "value": 7,
+    "title": "Субтитры",
+    "href": "subtitles"
+   }
+  ],
+  "creators": [
+   {
+    "url": "/catalog/director/4",
+    "title": "Синкай Макото",
+    "id": 4
+   }
+  ],
+  "studios": [
+   {
+    "id": 6,
+    "title": "CoMix Wave Films",
+    "uri": "comixwavefilms",
+    "url": "/catalog/studio/comixwavefilms"
+   }
+  ],
+  "original": "Оригинальная идея",
+  "viewing_order": [],
+  "episodes": {
+   "count": 1,
+   "aired": 1,
+   "next_date": 0,
+   "prev_date": 0
+  },
+  "comments_count": 563,
+  "parent_comments_count": 397,
+  "reviews_count": 1,
+  "blogger_videos_count": 1,
+  "partner_videos_count": 1,
+  "trailers_count": 4,
+  "random_screenshots": [
+   {
+    "time": -21,
+    "id": 334139,
+    "episode": "1",
+    "sizes": {
+     "small": "https://i.kodikres.com/screenshots/video/34204/1.jpg",
+     "full": "https://i.kodikres.com/screenshots/video/34204/1.jpg"
+    }
+   }
+  ],
+  "posts_count": 1,
+  "lists_count": 50178
+ }
+}

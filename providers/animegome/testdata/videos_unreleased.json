@@ -1,0 +1,10 @@
+{
+ "status": "success",
+ "data": {
+  "numVideos": 0,
+  "isWatched": null,
+  "bookmarks": false,
+  "content": "\n",
+  "content_online": "<div class=\"position-absolute translate-middle start-50 top-50 w-100 px-4\">\n                                        <div class=\"h5 text-md-center\">\n                Эпизод выйдет 21 ноября 2026 15:30 (Монако)            </div>\n            <div class=\"text-secondary-emphasis text-md-center\">Указана дата официальной премьеры эпизода. На сайте появится в течение нескольких часов</div>\n            </div>\n"
+ }
+}
